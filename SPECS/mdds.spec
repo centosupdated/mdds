@@ -1,6 +1,6 @@
 Name: mdds
 Version: 0.8.1
-Release: 2%{?dist}
+Release: 3%{?dist}
 Summary: A collection of multi-dimensional data structures and indexing algorithms
 
 Group: Development/Libraries
@@ -58,6 +58,9 @@ make check %{?_smp_mflags}
 %doc AUTHORS COPYING NEWS README
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 0.8.1-3
+- Mass rebuild 2013-12-27
+
 * Mon Jun 10 2013 David Tardon <dtardon@redhat.com> - 0.8.1-2
 - trivial changes
 
